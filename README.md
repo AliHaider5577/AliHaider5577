@@ -9,21 +9,27 @@ I'm looking for **Applied AI Engineer, ML Engineer and Data Scientist** roles in
 - 🏭 **MSc thesis:** fast domain adaptation for anomaly detection on industrial surface images, evaluated with AUROC and anomaly heatmaps
 - 🧪 **Research internship, University of Verona:** an image alignment and stitching pipeline that rebuilds marble surfaces from patches for automated defect inspection
 - 📊 **Nativesol:** data cleaning and analysis with Python and SQL, plus data prep and model evaluation for ML experiments
-- 📱 **Android:** built apps in Java with Android Studio; I also publish my own apps, like [Sleep Sounds – Deep Relaxation](https://play.google.com/store/apps/details?id=com.wise.studio.relax.sleepsounds) on Google Play
+- 📱 **Mobile apps:** worked as a Mobile Application Developer at Tecnohub in Pakistan, building Android apps in Java with Android Studio. I publish my own apps on Google Play, like [Sleep Sounds – Deep Relaxation](https://play.google.com/store/apps/details?id=com.wise.studio.relax.sleepsounds), and I'm now building new ones independently with Flutter
 
 ### What I'm working toward
 
 - Building end-to-end applied AI projects, from data to a model people can actually use
 - Moving my computer vision work from notebooks into clean, reusable code
-- Shipping small Flutter apps on the side
+- Building and publishing more Flutter apps alongside my AI work
 - Getting my Italian past A2
 
-### Tools
+### Tech I use
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=py,pytorch,tensorflow,sklearn,mysql,mongodb&theme=light" alt="Python, PyTorch, TensorFlow, Scikit-learn, MySQL, MongoDB" /><br/>
+  <img src="https://skillicons.dev/icons?i=flutter,dart,androidstudio,java,cpp,cs,git,vscode&theme=light" alt="Flutter, Dart, Android Studio, Java, C++, C#, Git, VS Code" />
+</p>
 
 - **ML / DL:** Python, PyTorch, TensorFlow, Scikit-learn, XGBoost
 - **Computer vision:** image processing, image stitching, anomaly detection, domain adaptation
 - **Data:** Pandas, NumPy, SQL (MySQL, MariaDB, Oracle), MongoDB, Power BI, Tableau
-- **Other:** Java, C++, C#, Android Studio, Git
+- **Mobile:** Flutter, Dart, Java, Android Studio
+- **Other:** C++, C#, Git, VS Code
 
 ### Selected projects
 
